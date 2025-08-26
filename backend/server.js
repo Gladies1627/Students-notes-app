@@ -6,7 +6,7 @@ const cors = require('cors');
 const dotenv = require('dotenv');
 const path = require('path');
 const PORT = 5000;
-const MONGO_URI = "mongodb://localhost:27017/studentNotesDB";
+const MONGO_URI = "mongodb+srv://gladies:mary@cluster0.rismpsx.mongodb.net/NotesDB?retryWrites=true&w=majority&appName=Cluster0";
 /*dotenv.config({ path: path.resolve(__dirname, '.env') });*/
 
 console.log('ENV PORT:', PORT); 
