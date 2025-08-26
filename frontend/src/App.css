@@ -1,0 +1,50 @@
+/* Make the whole view fill the screen and set background image */
+.app-container {
+  min-height: 100vh;
+  min-width: 100vw;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  color: white;
+  background-image: url('/home.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* To vertically center in viewport */
+  justify-content: center;
+  text-align: center;
+}
+
+/* Style button group */
+.button-group {
+  margin-bottom: 20px;
+}
+
+/* Buttons styling */
+button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+/* Heading and paragraph */
+h1 {
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+}
